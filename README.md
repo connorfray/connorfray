@@ -1,6 +1,6 @@
 <img src="banner.svg" alt="Connor Fray: software asset management, IT sourcing and AI tooling" width="100%">
 
-I manage software renewals, vendor contracts and licensing for an enterprise software portfolio, and I direct AI-built tools that make that work faster and easier to check. Every tool here was specified and directed by me and written by Claude Code.
+I lead software asset management, strategic sourcing and AI spend governance for an enterprise software portfolio. The tools here are ones I designed and directed to make that work faster and easier to verify; Claude Code wrote the code.
 
 ### The SAM family
 
