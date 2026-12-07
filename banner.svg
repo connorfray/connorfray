@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+  <title id="t">Connor Fray</title>
+  <desc id="d">Software asset management, IT sourcing and AI tooling. Home of the SAM family of open source tools.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0.45">
+      <stop offset="0" stop-color="#0b3a75"/>
+      <stop offset="0.38" stop-color="#1a4fd0"/>
+      <stop offset="0.72" stop-color="#6a2bd6"/>
+      <stop offset="1" stop-color="#a8177a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#g)"/>
+  <circle cx="1128" cy="22" r="150" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="36" cy="258" r="130" fill="#ffffff" fill-opacity="0.06"/>
+  <g font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#ffffff">
+    <text x="64" y="92" font-size="20" font-weight="600" letter-spacing="2.5" fill-opacity="0.85">SOFTWARE ASSET MANAGEMENT  ·  IT SOURCING  ·  AI TOOLING</text>
+    <text x="62" y="160" font-size="64" font-weight="800">Connor Fray</text>
+    <text x="64" y="208" font-size="24" fill-opacity="0.92">I run software renewals and direct AI-built tools that make the work faster to check.</text>
+  </g>
+</svg>
