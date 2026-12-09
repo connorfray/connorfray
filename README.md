@@ -1,24 +1,19 @@
-<img src="banner.svg" alt="Connor Fray: software asset management, IT sourcing and AI tooling" width="100%">
+<p><picture><source media="(max-width: 600px)" srcset="board/sign-m.svg"><img src="board/sign.svg" width="100%" align="top" alt="Connor Fray: software renewals, IT sourcing and AI spend"></picture><a href="https://github.com/connorfray/sam-runway"><picture><source media="(max-width: 600px)" srcset="board/runway-m.svg"><img src="board/runway.svg" width="100%" align="top" alt="SAM Runway: What renews next, what it costs and what changed, from files you already keep."></picture></a><a href="https://github.com/connorfray/sam-daybook"><picture><source media="(max-width: 600px)" srcset="board/daybook-m.svg"><img src="board/daybook.svg" width="100%" align="top" alt="SAM Daybook: Daily notes that build each vendor’s record and a radar of open tasks."></picture></a><a href="https://github.com/connorfray/sam-ask"><picture><source media="(max-width: 600px)" srcset="board/ask-m.svg"><img src="board/ask.svg" width="100%" align="top" alt="SAM Ask: Tested contract and deal math for AI assistants, as an MCP server."></picture></a><a href="https://github.com/connorfray/sam-agent"><picture><source media="(max-width: 600px)" srcset="board/agent-m.svg"><img src="board/agent.svg" width="100%" align="top" alt="SAM Agent: Renewal and negotiation drafts with a source on every figure. A person decides."></picture></a><a href="https://github.com/connorfray/sam-seat-calculator"><picture><source media="(max-width: 600px)" srcset="board/seat-calculator-m.svg"><img src="board/seat-calculator.svg" width="100%" align="top" alt="SAM Seat Calculator: What AI seats cost over a contract term: run rate, spending cap and waste checks."></picture></a><a href="https://github.com/connorfray/sam-lab"><picture><source media="(max-width: 600px)" srcset="board/lab-m.svg"><img src="board/lab.svg" width="100%" align="top" alt="SAM Lab: Can a free local model read contracts? 20 public tasks, scored beside Claude."></picture></a></p>
 
-I lead software asset management, strategic sourcing and AI spend governance for an enterprise software portfolio. The tools here are ones I designed and directed to make that work faster and easier to verify; Claude Code wrote the code.
+I lead software asset management, strategic sourcing and AI spend governance for an enterprise software portfolio. I designed and directed these tools to make that work faster and easier to verify; Claude Code wrote the code.
 
 ### The SAM family
 
-Six open source projects (MIT license) for people who run software renewals, vendors and licenses. They share one invented company, Larkfield Group, so every demo tells the same story.
+The board lists six open source projects (MIT license) for people who run software renewals, vendors and licenses. Select a row to open its repository. They share one invented company, Larkfield Group, so every demo tells the same story.
 
-| Project | What it does |
-| --- | --- |
-| [**SAM Runway**](https://github.com/connorfray/sam-runway) | A local renewals and software asset dashboard: what is due, what it costs and what changed, read from the tracker and exports you already keep. [Live demo](https://sam-family-site.cfray.workers.dev/runway-demo/) |
-| [**SAM Daybook**](https://github.com/connorfray/sam-daybook) | A local daily notes app for vendor and renewal work that builds each vendor's record and an open-task radar from the daily log. |
-| [**SAM Ask**](https://github.com/connorfray/sam-ask) | An MCP server that gives an AI assistant tested contract and deal math: notice deadlines, uplift caps, true-ups, quote comparisons and savings. |
-| [**SAM Agent**](https://github.com/connorfray/sam-agent) | A Claude Code agent for renewals, negotiation and budget tie-outs. Drafts with a source on every figure; decisions stay with a person. |
-| [**SAM Seat Calculator**](https://github.com/connorfray/sam-seat-calculator) | What AI seats cost over a contract term: run rate, spending cap and waste checks. [Try it](https://sam-seat-calculator.cfray.workers.dev) |
-| [**SAM Lab**](https://github.com/connorfray/sam-lab) | Can a free local model read contracts? A scorecard of a local model beside Claude on 20 public contract-extraction tasks. |
+Try them in your browser:
 
-**See them together:** [sam-family-site.cfray.workers.dev](https://sam-family-site.cfray.workers.dev)
+- [SAM Runway live demo](https://sam-family-site.cfray.workers.dev/runway-demo/)
+- [SAM Seat Calculator](https://sam-seat-calculator.cfray.workers.dev)
+- [The whole SAM family](https://sam-family-site.cfray.workers.dev)
 
 ### What I work on
 
-Software asset management and renewals · IT sourcing and negotiation · AI spend governance · contract and renewal tooling with Claude and MCP
+Software asset management and renewals, IT sourcing and negotiation, AI spend governance, and contract and renewal tooling with Claude and MCP.
 
 [LinkedIn](https://www.linkedin.com/in/connor-fray-47a025206)
