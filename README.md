@@ -8,7 +8,7 @@ The board lists six open source projects (MIT license) for people who run softwa
 
 Try them in your browser:
 
-- [SAM Runway live demo](https://sam-family-site.cfray.workers.dev/runway-demo/)
+- [SAM Runway live demo](https://connorfray.github.io/sam-runway/)
 - [SAM Seat Calculator](https://sam-seat-calculator.cfray.workers.dev)
 - [The whole SAM family](https://sam-family-site.cfray.workers.dev)
 
